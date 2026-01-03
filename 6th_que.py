@@ -1,10 +1,7 @@
-distance = int(input("Enter your distance:"))
+number = int(input("Enter number "))
+factorial = 1
 
-if distance < 3:
-  transport = "Walk"
-elif distance <= 15:
-  transport = "Bike"
-else:
-  transport = "Car"
-
-print("AI recommends you the transport of:", transport)
+while number > 0:
+  factorial = factorial * number
+  number = number - 1
+print("factorial is :", factorial)

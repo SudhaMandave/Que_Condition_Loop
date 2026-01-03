@@ -1,9 +1,8 @@
-age = int(input("Enter your age:"))
-day = input("Enter your movie day:")
+number = int(input("Enter number:"))
 
-price = 12 if age >= 18 else 8
+sum_even = 0
 
-if day == "Wednesday":
-  price -= 2
-
-print ("Ticket price for you is $", price)
+for i in range(1, number+1):
+  if i % 2 == 0:
+    sum_even += i
+print("Sum of Even Numbers:", sum_even)

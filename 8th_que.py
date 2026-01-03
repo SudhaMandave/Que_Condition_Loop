@@ -1,11 +1,11 @@
-password = input("Enter your password:")
-pass_char = len(password)
+number = int(input("Enter number: "))
 
-if pass_char < 6:
-  strength = "Weak"
-elif pass_char <= 10:
-  strength = "Medium"
-else:
-  strength = "Strong"
+is_prime = True
 
-print("Password Strength is: ",strength)
+if number > 1:
+  for i in range(2, number):
+    if (number % i) == 0:
+      is_prime = False
+      break
+
+print(is_prime)

@@ -1,6 +1,9 @@
-year = int(input("Enter year:"))
+items = ["apple", "banana", "orange", "apple", "mango"]
 
-if (year % 400 == 0) or (year % 4 == 0 and year % 100 != 0):
-  print(year, " is a leap year")
-else:
-  print(year, " is NOT a leap year")
+unique_item = set()
+
+for item in items:
+  if item in unique_item:
+    print("Duplicate: ", item)
+    break
+  unique_item.add(item)

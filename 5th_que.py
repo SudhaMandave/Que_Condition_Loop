@@ -1,10 +1,6 @@
-Weather = input("Weather is:")
+input_str = input("Type String: ")
 
-if Weather == "Sunny":
-  activity = "Go for a walk"
-elif Weather == "Rainy":
-  activity = "Read a book"
-elif Weather == "Snowy":
-  activity = "Build a snowman"
-
-print("You should", activity)
+for char in input_str:
+  if input_str.count(char) == 1:
+    print ("Char is: ", char)
+    break

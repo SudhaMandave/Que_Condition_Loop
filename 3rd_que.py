@@ -1,18 +1,8 @@
-marks = int(input("Enter your marks:"))
+number_table = int(input("Table number:"))
 
-if marks >= 101:
-  print("Please verify your grade again")
-  exit()
+for i in range(1,11):
+  if i == 5:
+    continue
+  number = number_table * i
   
-if marks>= 90:
-  grade = "A"
-elif marks >= 80:
-  grade = "B"
-elif marks >= 70:
-  grade = "C"
-elif marks >= 60:
-  grade = "D"
-else:
-  grade = "F"
-
-print("Your Grade based on marks is:", grade)
+  print(number_table, 'X', i, '=', number )
